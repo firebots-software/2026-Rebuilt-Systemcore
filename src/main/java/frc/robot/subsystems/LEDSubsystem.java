@@ -57,12 +57,13 @@ public class LEDSubsystem extends SubsystemBase {
   }
 
   public LEDState computeState() {
-    if (RobotState.isDisabled()) return LEDState.FLAME;
-    if (RobotState.isAutonomousEnabled()) return LEDState.RAINBOW;
+    return LEDState.FLAME;
+    // if (RobotState.isDisabled()) return LEDState.FLAME;
+    // if (RobotState.isAutonomousEnabled()) return LEDState.RAINBOW;
 
-    if (active.getAsBoolean() && inRange.getAsBoolean()) return LEDState.ACTIVE_IN_RANGE;
-    else if (active.getAsBoolean() && !inRange.getAsBoolean()) return LEDState.ACTIVE;
-    return LEDState.NONE;
+    // if (active.getAsBoolean() && inRange.getAsBoolean()) return LEDState.ACTIVE_IN_RANGE;
+    // else if (active.getAsBoolean() && !inRange.getAsBoolean()) return LEDState.ACTIVE;
+    // return LEDState.NONE;
   }
 
   public void applyState(LEDState state) {
