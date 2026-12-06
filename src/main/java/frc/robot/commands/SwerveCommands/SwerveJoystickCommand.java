@@ -96,6 +96,8 @@ public class SwerveJoystickCommand extends Command {
       turningSpeed = turningSpeed * turningSpeed * turningSpeed;
     }
 
+    turningSpeed *= Constants.Swerve.GLOBAL_SWERVE_MULT;
+
     // slew rate
     xSpeed = xSpeed * Constants.Swerve.PHYSICAL_MAX_SPEED_METERS_PER_SECOND;
     ySpeed = ySpeed * Constants.Swerve.PHYSICAL_MAX_SPEED_METERS_PER_SECOND;
